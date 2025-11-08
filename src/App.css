@@ -1,0 +1,255 @@
+/* estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* APP modo oscuro */
+.App.modo-oscuro {
+  background-color: #101820;
+  color: #ffffff;
+}
+
+/* APP modo claro */
+.App {
+  background-color: #f2f2f2;
+  color: #101820;
+}
+
+/* modo claro Header */
+.App:not(.modo-oscuro) header {
+  background-color: #7d35f0;
+  border-top: 5px solid #101820;
+  padding: 20px;
+  color: #101820;
+  border-bottom: 5px solid #101820;
+  position: relative;
+}
+
+/* modo oscuro Header */
+.App.modo-oscuro header {
+  background-color: #f2aa4c;
+  border-top: 5px solid #fcfdfd;
+  padding: 20px;
+  color: #101820;
+  border-bottom: 5px solid #fbfbfc;
+  position: relative;
+}
+
+/* boton para cambiar el modo */
+.boton-modo {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background-color: #101820;
+  color: #f2aa4c;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.boton-modo:hover {
+  transform: scale(1.1);
+}
+
+/* botones de generos */
+.botones-genero button {
+  margin: 5px;
+  padding: 15px 20px;
+  border: none;
+  background-color: #54f135;
+  color: #101820;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.botones-genero button:hover {
+  transform: scale(1.1);
+}
+
+.App.modo-oscuro .botones-genero button {
+
+  background-color: #f2aa4c;
+  
+}
+
+/* carrusel */
+.carrusel {
+  width: 80%;
+  margin: 20px auto;
+  overflow: hidden;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #111;
+}
+
+/* carrusel modo claro */
+.App:not(.modo-oscuro) .carrusel {
+  background-color: #ddd;
+  border: 2px solid #101820;
+}
+
+.carrusel-contenido {
+  display: flex;
+  gap: 20px;
+  animation: mover 20s linear infinite;
+}
+
+@keyframes mover {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.foto-artista {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 10px;
+  border: 4px solid #f2aa4c;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.foto-artista:hover {
+  transform: scale(1.1);
+}
+
+/* canciones y letras */
+.artistas {
+  background-color: #1a1a1a;
+  margin: 20px auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px #f2aa4c;
+}
+
+/* modo claro */
+.App:not(.modo-oscuro) .artistas {
+  background-color: #fff;
+  box-shadow: 0px 0px 10px #101820;
+}
+
+.artistas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cancion-titulo {
+  cursor: pointer;
+  display: inline-block;
+  transition: color 0.3s;
+}
+
+.cancion-titulo:hover {
+  color: #f2aa4c;
+}
+
+.letra-cancion {
+  white-space: pre-line;
+  margin-top: 8px;
+  font-style: italic;
+  line-height: 1.6;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: #252525;
+  border: 1px solid #ddd;
+  color: #f2aa4c;
+  animation: aparecer 0.3s ease-in;
+}
+
+/* modo claro */
+.App:not(.modo-oscuro) .letra-cancion {
+  background-color: #f2f2f2;
+  color: #101820;
+  border: 1px solid #101820;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* footer modo oscuro */
+.App.modo-oscuro footer {
+  background-color: #f2aa4c;
+  color: #0c0c0c;
+  border-top: 5px solid #f8f7f7;
+  height: 100px;           /* altura fija */
+  line-height: 100px;      /* centra verticalmente el texto */
+  margin: 0;              /* elimina margen extra */
+  padding: 0;             /* elimina padding extra */
+}
+
+/* footer modo claro */
+.App:not(.modo-oscuro) footer {
+  color: #101820;
+  background-color: #7d35f0;  
+  border-top: 5px solid #101820;
+  height: 100px;           /* altura fija */
+  line-height: 100px;      /* centra verticalmente el texto */
+  margin: 10;
+  padding: 0;
+  
+}
+
+/* Párrafos dentro del footer */
+footer p {
+  font-size: 16px;      /* letra más pequeña */
+  line-height: 1.1;     /* interlineado pegado */
+  margin: 2px 0;        /* elimina espacio extra entre párrafos */
+}
+
+
+/* reproductor */
+.reproductor {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #111;
+  border: 2px solid #f2aa4c;
+  border-radius: 10px;
+  width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0px 0px 10px #f2aa4c;
+}
+
+/* modo claro */
+.App:not(.modo-oscuro) .reproductor {
+  background-color: #fff;
+  border: 2px solid #101820;
+  box-shadow: 0px 0px 10px #101820;
+}
+
+.reproductor h4 {
+  margin-bottom: 10px;
+  color: #f2aa4c;
+}
+
+/* modo claro titulo reproductor */
+.App:not(.modo-oscuro) .reproductor h4 {
+  color: #101820;
+}
+
+/* descripcion del genero */
+.descripcion-genero {
+  width: 80%;        /* ancho maximo */
+  margin: 10px auto;       /* centra horizontalmente */
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: justify;
+  color: #f2aa4c;          /* color para modo oscuro */
+  padding: 0 10px;         /* espacio horizontal pequeño */
+}
+
+/* modo claro */
+.App:not(.modo-oscuro) .descripcion-genero {
+  color: #101820;
+}
